@@ -42,7 +42,7 @@
 ## ⚡ Fun Facts
 
 * I’m into **gaming laptops** 🎮 and **anime** 🍿.
-* Books I read: *Clean Code*, *Think and Grow Rich*, *Node.js Design Patterns*.
+* Books I read: *Designing Data Intenside Applications*, *Node.js Design Patterns*.
 
 ---
 
